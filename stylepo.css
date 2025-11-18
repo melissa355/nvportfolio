@@ -1,0 +1,162 @@
+/* style de base */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #c2ecf5;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px; /* Contenu centré et pas trop large */
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #bcecf9; /* Fond blanc pour le contenu */
+}
+
+/* --- Typographie --- */
+h1,
+h2,
+h3 {
+  color: #111;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+h2 {
+  font-size: 1.8rem;
+  text-align: center;
+  border-bottom: 2px solid #eee; /* Séparateur de section */
+  padding-bottom: 10px;
+  margin-top: 40px;
+}
+
+h3 {
+  font-size: 1.3rem;
+  color: #0056b3; /* Bleu pour les sous-titres */
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* --- Structure des sections --- */
+.section {
+  margin-bottom: 40px; /* Espace entre chaque section */
+}
+
+/* Carte simple pour le contenu */
+.carte {
+  background-color: #ffffff;
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* --- 1. Header / Accueil --- */
+#accueil {
+  text-align: center;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #f8f8f8;
+}
+
+#accueil h2 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  color: #555;
+  margin-top: 0;
+  margin-bottom: 20px;
+  border: none;
+}
+
+.accroche {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #444;
+}
+
+.contact-links a {
+  display: inline-block;
+  background-color: #007bff;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 5px;
+  margin: 5px;
+  text-decoration: none;
+}
+.contact-links a:hover {
+  background-color: #0056b3;
+}
+
+/* --- 3. Projets --- */
+.projet .outils {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #666;
+}
+
+/* --- 4. Compétences --- */
+.competences-listes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.competences-listes .carte {
+  flex: 1;
+  min-width: 250px;
+}
+
+/* --- 6. Centres d'intérêt --- */
+.interets-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.interets-list li {
+  background-color: #eee;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+}
+
+/* --- 7. Footer --- */
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 2px solid #eee;
+}
+.footer p {
+  margin: 5px 0;
+}
+.copyright {
+  font-size: 0.9rem;
+  color: #888;
+}
